@@ -110,9 +110,11 @@ These results suggest that the quantized approach can maintain high accuracy whi
 # Example
 ## With GloVe
 
-<img width="519" alt="Screenshot 2025-06-14 alle 08 41 06" src="https://github.com/user-attachments/assets/e5d7f424-643a-4223-ab63-cb91228ff3f8" />
+<img width="519" height="1047" alt="Screenshot 2025-06-14 alle 08 41 06" src="https://github.com/user-attachments/assets/ba4285e3-3009-4124-953c-bae72a990f42" />
 
 
 ## With word2vec
 
-<img width="492" alt="Screenshot 2025-06-21 alle 18 42 48" src="https://github.com/user-attachments/assets/941136d4-15b4-4b30-afe1-e5868dc72939" />
+
+<img width="492" height="1067" alt="Screenshot 2025-06-21 alle 18 42 48" src="https://github.com/user-attachments/assets/032f6bcf-73db-4e95-b710-6172a8aa2bce" />
+
